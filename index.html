@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gesture Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <p class="eyebrow">CAMERA POWERED</p>
+      <h1>Rock <span>Paper</span> Scissors</h1>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score-card">
+        <span>You</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <div class="round" id="round">Round 1</div>
+      <div class="score-card computer">
+        <span>Computer</span>
+        <strong id="computer-score">0</strong>
+      </div>
+    </section>
+
+    <section class="battle">
+      <div class="camera-panel">
+        <video id="webcam" autoplay playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div class="camera-status" id="camera-status">Camera off</div>
+      </div>
+
+      <div class="choices">
+        <div class="choice-card">
+          <span>Your move</span>
+          <strong id="player-choice">❔</strong>
+        </div>
+        <div class="versus">VS</div>
+        <div class="choice-card">
+          <span>Computer</span>
+          <strong id="computer-choice">❔</strong>
+        </div>
+      </div>
+    </section>
+
+    <p class="gesture" id="gesture">Show a gesture to play</p>
+    <p class="result" id="result" aria-live="polite">Start the camera, then show your hand</p>
+
+    <div class="actions">
+      <button id="camera-button" type="button">📷 Enable camera</button>
+      <button id="reset-button" type="button">↻ Reset</button>
+    </div>
+
+    <section class="manual" aria-label="Manual controls">
+      <button class="choice" data-choice="rock"><span>✊</span>Rock</button>
+      <button class="choice" data-choice="paper"><span>✋</span>Paper</button>
+      <button class="choice" data-choice="scissors"><span>✌️</span>Scissors</button>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
